@@ -1,0 +1,36 @@
+
+COCKTAIL COLLECTION
+
+
+                        Cocktail: Mojito
+                        Type: Classic
+                        Alcohol Content: 10%
+                        Ingredients:
+                          1. 50ml White Rum
+  2. 20ml Fresh Lime Juice
+  3. 6 Mint Leaves
+  4. 2 tsp Sugar
+  5. Soda Water
+                        Recipe:
+                        
+                    1. Muddle mint leaves with sugar and lime juice
+                    2. Add rum and fill glass with ice
+                    3. Top with soda water
+                    4. Garnish with mint sprig and lime wedge
+                        
+
+                        Cocktail: Margarita
+                        Type: Classic
+                        Alcohol Content: 15%
+                        Ingredients:
+                          1. 50ml Tequila
+  2. 25ml Triple Sec
+  3. 25ml Fresh Lime Juice
+  4. Salt for rim
+                        Recipe:
+                        
+                    1. Rim glass with salt
+                    2. Shake tequila, triple sec, and lime juice with ice
+                    3. Strain into prepared glass
+                    4. Garnish with lime wheel
+                        

@@ -1,0 +1,43 @@
+﻿@page
+@model AutofacApp.Pages.CocktailsModel
+@{
+}
+
+<div class="container mt-4">
+    <h1>Cocktail</h1>
+
+    <div class="card mt-4">
+        <div class="card-body">
+            <h3>Display Options</h3>
+            <form method="post">
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" asp-for="DisplayMode" value="short" id="short">
+                    <label class="form-check-label" for="short">Short Info</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" asp-for="DisplayMode" value="full" id="full">
+                    <label class="form-check-label" for="full">Full Info</label>
+                </div>
+
+                <div class="form-check mt-3">
+                    <input class="form-check-input" type="checkbox" asp-for="SaveToFile" id="saveToFile">
+                    <label class="form-check-label" for="saveToFile">
+                        Save output to file
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary mt-3">Display Cocktails</button>
+            </form>
+        </div>
+    </div>
+
+    @if (Model.OutputMessage != null)
+    {
+        <div class="card mt-4">
+            <div class="card-body">
+                <h4>Output:</h4>
+                <pre class="bg-dark text-light p-3">@Model.OutputMessage</pre>
+            </div>
+        </div>
+    }
+</div>
